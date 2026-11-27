@@ -1,0 +1,16 @@
+{
+  "name": "colorid-mcp",
+  "version": "1.0.0",
+  "description": "Stdio bridge to the ColorID paint color MCP server at https://colorid.org/mcp",
+  "license": "MIT",
+  "author": "Zeisoft",
+  "homepage": "https://colorid.org/api/",
+  "repository": { "type": "git", "url": "git+https://github.com/zeisoft/colorid-mcp.git" },
+  "mcpName": "org.colorid/paint-colors",
+  "type": "module",
+  "bin": { "colorid-mcp": "dist/index.js" },
+  "files": ["dist"],
+  "engines": { "node": ">=18" },
+  "scripts": { "build": "tsc" },
+  "devDependencies": { "@types/node": "^22.10.0", "typescript": "^5.7.0" }
+}
