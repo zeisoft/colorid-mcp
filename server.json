@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "org.colorid/paint-colors",
   "title": "ColorID Paint Colors",
-  "description": "Find paint colors by name or code and match any hex to the closest paint in 35 brands and RAL.",
-  "version": "1.0.0",
+  "description": "Paint color matching: closest paint to any hex in 35 brands and RAL, search by name or code",
+  "version": "1.0.1",
   "websiteUrl": "https://colorid.org/api/",
   "repository": {
     "url": "https://github.com/zeisoft/colorid-mcp",
