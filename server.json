@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "org.colorid/paint-colors",
   "title": "ColorID Paint Colors",
-  "description": "Paint colors: match any hex, RGB, Lab or palette to 39 brands and RAL, browse a brand, search by name",
+  "description": "Match hex, RGB, Lab or a palette to paint in 39 brands and RAL, browse a brand, search by name",
   "version": "1.1.0",
   "websiteUrl": "https://colorid.org/developers/",
   "repository": {
@@ -13,7 +13,9 @@
     {
       "src": "https://colorid.org/icon.png",
       "mimeType": "image/png",
-      "sizes": ["96x96"]
+      "sizes": [
+        "96x96"
+      ]
     }
   ],
   "remotes": [
