@@ -1,5 +1,7 @@
 # ColorID MCP server
 
+[![ColorID MCP server](https://glama.ai/mcp/servers/zeisoft/colorid-mcp/badges/score.svg)](https://glama.ai/mcp/servers/zeisoft/colorid-mcp)
+
 Paint color lookup and matching for AI assistants. Ask for a paint by name or code, or give a hex color and get the closest paint in each brand, ranked by CIEDE2000 (ΔE). The library covers 39 paint brands (Sherwin-Williams, Benjamin Moore, Behr, Farrow & Ball, Dulux, Caparol and more) and RAL Classic.
 
 The server is hosted. Connect your client to:
@@ -11,6 +13,10 @@ https://colorid.org/mcp
 It speaks Streamable HTTP and needs no API key or sign-in. All three tools are read-only. This repository holds the documentation, the directory metadata and a small stdio bridge for clients that only start local servers. Every answer comes from colorid.org; the repository holds no color data.
 
 REST endpoints and setup for every client: https://colorid.org/developers/
+
+## Try it on Glama
+
+The server is listed on Glama: https://glama.ai/mcp/servers/zeisoft/colorid-mcp (hosted connector: https://glama.ai/mcp/connectors/org.colorid/paint-colors). There you can browse the three tools and their quality score, and call them online in the [MCP Inspector](https://glama.ai/mcp/inspector) before you connect a client.
 
 ## Connect a client
 
