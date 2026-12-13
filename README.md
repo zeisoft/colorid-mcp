@@ -1,6 +1,6 @@
 # ColorID MCP server
 
-Paint color lookup and matching for AI assistants. Ask for a paint by name or code, or give a hex color and get the closest paint in each brand, ranked by CIEDE2000 (ΔE). The library covers 35 paint brands (Sherwin-Williams, Benjamin Moore, Behr, Farrow & Ball, Dulux, Caparol and more) and RAL Classic.
+Paint color lookup and matching for AI assistants. Ask for a paint by name or code, or give a hex color and get the closest paint in each brand, ranked by CIEDE2000 (ΔE). The library covers 39 paint brands (Sherwin-Williams, Benjamin Moore, Behr, Farrow & Ball, Dulux, Caparol and more) and RAL Classic.
 
 The server is hosted. Connect your client to:
 
@@ -10,7 +10,7 @@ https://colorid.org/mcp
 
 It speaks Streamable HTTP and needs no API key or sign-in. All three tools are read-only. This repository holds the documentation, the directory metadata and a small stdio bridge for clients that only start local servers. Every answer comes from colorid.org; the repository holds no color data.
 
-REST endpoints for the same data: https://colorid.org/api/
+REST endpoints and setup for every client: https://colorid.org/developers/
 
 ## Connect a client
 
@@ -74,7 +74,7 @@ The schemas below are copied from the server's `tools/list` answer (protocol 202
 
 ### `find_paint_color`: Find a paint color
 
-Look up paint colors by name or color code across 35 paint brands (Sherwin-Williams, Benjamin Moore, Behr, Farrow & Ball, Dulux, Caparol and more) and RAL Classic. Returns each match with its code, hex, RGB, LAB, LRV and colorid.org page. An exact code match comes first. Examples: {"query": "Hale Navy"}, {"query": "SW 7029"}, {"query": "7016", "brand": "ral"}.
+Look up paint colors by name or color code across 39 paint brands (Sherwin-Williams, Benjamin Moore, Behr, Farrow & Ball, Dulux, Caparol and more) and RAL Classic. Returns each match with its code, hex, RGB, LAB, LRV and colorid.org page. An exact code match comes first. Examples: {"query": "Hale Navy"}, {"query": "SW 7029"}, {"query": "7016", "brand": "ral"}.
 
 | Argument | Type | Required | Description |
 |---|---|---|---|
@@ -300,7 +300,7 @@ Look up paint colors by name or color code across 35 paint brands (Sherwin-Willi
 
 ### `match_color`: Match a color to paint
 
-Find the closest paint color in each brand to a hex color, ranked by CIEDE2000 (ΔE). Only paints within ΔE 6 are returned, each with a verdict: veryClose (under 2), close (under 4) or similar (up to 6). Searches all 35 paint brands unless brands is given; add "ral" to include RAL Classic. Use it to find the same color in another brand: pass that color's hex. Examples: {"hex": "#7F9B8E"}, {"hex": "D4CDC4", "brands": ["sherwin-williams", "benjamin-moore"], "limit": 2}.
+Find the closest paint color in each brand to a hex color, ranked by CIEDE2000 (ΔE). Only paints within ΔE 6 are returned, each with a verdict: veryClose (under 2), close (under 4) or similar (up to 6). Searches all 39 paint brands unless brands is given; add "ral" to include RAL Classic. Use it to find the same color in another brand: pass that color's hex. Examples: {"hex": "#7F9B8E"}, {"hex": "D4CDC4", "brands": ["sherwin-williams", "benjamin-moore"], "limit": 2}.
 
 | Argument | Type | Required | Description |
 |---|---|---|---|
