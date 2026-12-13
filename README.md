@@ -80,7 +80,7 @@ The schemas below are copied from the server's `tools/list` answer (protocol 202
 
 ### `find_paint_color`: Find a paint color
 
-Look up paint colors by name or color code, such as "Hale Navy" or "SW 7029", across all 39 paint brands and RAL Classic, or in one brand. Use it when the user names a specific paint; for paints similar to a color value use match_color, and to list a brand's colors without naming one use browse_brand_colors. Matching is case-insensitive text matching, not fuzzy: an exact code match comes first, then colors whose name or code contains the query, in catalog order, so one name used by several brands returns one entry per brand (narrow it with brand). Returns at most limit colors (max 20, no paging) and an empty results array, not an error, when nothing matches. Read-only; about 60 requests per minute per IP, shared by all tools.
+Look up paint colors by name or color code, such as "Hale Navy" or "SW 7029", across all 39 paint brands and RAL Classic, or in one brand. Use it when the user names a specific paint; for paints similar to a color value use match_color, and to list a brand's colors without naming one use browse_brand_colors. Matching is case-insensitive text matching, not fuzzy: an exact code match comes first, then colors whose name or code contains the query, in catalog order, so a name used by several brands appears under each (narrow it with brand). Returns at most limit colors (max 20, no paging) and an empty results array, not an error, when nothing matches. Read-only; about 60 requests per minute per IP, shared by all tools.
 
 | Argument | Type | Required | Description |
 |---|---|---|---|
